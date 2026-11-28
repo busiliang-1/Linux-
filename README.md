@@ -40,6 +40,13 @@ python main.py
 
 按 `Ctrl+C` 正常退出程序。
 
+`main.py` 已包含 shebang（`#!/usr/bin/env python`）并在 git 中记录了可执行权限，
+因此克隆后也可以直接运行：
+
+```bash
+./main.py
+```
+
 ## 依赖安装方法
 
 本项目只使用 Python 标准库（`time`、`datetime`），不需要安装第三方包，

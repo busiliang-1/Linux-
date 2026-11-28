@@ -1,3 +1,4 @@
+#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """主程序入口：循环打印当前系统时间，按 Ctrl+C 退出。
 
