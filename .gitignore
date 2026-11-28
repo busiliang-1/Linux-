@@ -1,0 +1,16 @@
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境目录
+venv/
+.venv/
+env/
+.env/
+
+# 本地临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
